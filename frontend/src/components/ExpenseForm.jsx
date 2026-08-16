@@ -120,30 +120,16 @@ function ExpenseForm({
             <option value="">
               Select Category
             </option>
-            <option value="Food">
-              Food
-            </option>
-            <option value="Travel">
-              Travel
-            </option>
-            <option value="Shopping">
-              Shopping
-            </option>
-            <option value="Bills">
-              Bills
-            </option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Bills">Bills</option>
             <option value="Entertainment">
               Entertainment
             </option>
-            <option value="Savings">
-              Savings
-            </option>
-            <option value="Personal">
-              Personal
-            </option>
-            <option value="Others">
-              Others
-            </option>
+            <option value="Savings">Savings</option>
+            <option value="Personal">Personal</option>
+            <option value="Others">Others</option>
           </select>
         </div>
 
@@ -156,6 +142,7 @@ function ExpenseForm({
             type="date"
             id="date"
             value={date}
+            max={new Date().toISOString().split("T")[0]}
             onChange={(e) =>
               setDate(e.target.value)
             }
@@ -179,12 +166,8 @@ function ExpenseForm({
             <option value="">
               Select Payment Method
             </option>
-            <option value="Cash">
-              Cash
-            </option>
-            <option value="UPI">
-              UPI
-            </option>
+            <option value="Cash">Cash</option>
+            <option value="UPI">UPI</option>
             <option value="Credit Card">
               Credit Card
             </option>
