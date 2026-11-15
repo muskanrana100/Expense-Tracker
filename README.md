@@ -153,39 +153,6 @@ The application is deployed using Vercel.
 
 ---
 
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd YOUR_PROJECT_FOLDER
-```
-
-### 3. Install Dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the Development Server
-
-```bash
-npm run dev
-```
-
-### 5. Open the Application
-
-Open the local URL displayed in your terminal to access the Expense Tracker application.
-
----
 
 ## 📚 Key Learnings
 
